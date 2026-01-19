@@ -1,0 +1,26 @@
+﻿@inherits LayoutComponentBase
+
+<HeadContent>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link href="/css/app.css" rel="stylesheet" />
+</HeadContent>
+
+<div class="min-h-screen bg-beige text-bosco">
+    <div class="pointer-events-none fixed inset-0 opacity-60"
+         style="background: radial-gradient(900px 500px at 15% 10%, rgba(30,111,107,0.18), transparent 60%),
+                           radial-gradient(800px 450px at 85% 15%, rgba(178,74,58,0.10), transparent 55%),
+                           radial-gradient(900px 500px at 50% 90%, rgba(201,162,39,0.10), transparent 60%);">
+    </div>
+
+    <div class="relative">
+        <Navbar />
+
+        <main class="mx-auto w-full max-w-6xl px-5 md:px-8 py-10 md:py-14">
+            @Body
+        </main>
+
+        <Footer />
+    </div>
+</div>

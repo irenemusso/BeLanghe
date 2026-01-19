@@ -1,0 +1,24 @@
+﻿@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+/* Piccoli tocchi “editoriali” */
+.prose-bl {
+    @apply text-bosco/90 leading-relaxed;
+}
+
+.link-soft {
+    @apply underline underline-offset-4 decoration-bosco/30 hover:decoration-bosco/70;
+}
+
+.btn-primary {
+    @apply inline-flex items-center justify-center rounded-xl px-5 py-3 text-sm font-semibold bg-ottanio text-white hover:opacity-90 transition;
+}
+
+.btn-outline {
+    @apply inline-flex items-center justify-center rounded-xl px-5 py-3 text-sm font-semibold border border-bosco/20 bg-white/60 hover:bg-white transition;
+}
+
+.card {
+    @apply rounded-2xl border border-bosco/10 bg-white/70 backdrop-blur p-6 shadow-sm;
+}
